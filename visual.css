@@ -1,0 +1,29 @@
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contenedor {
+  max-width: 1400px;
+  /*min-height: 700px;*/
+  min-height: 400px;
+  margin: 0 auto;
+  background-color: rgba(3, 38, 112, 0.5);
+}
+
+.box {
+  display: inline-block;
+  width: 49%;
+  background-color: rgba(173, 216, 230, 0.7);
+  padding: 20px;
+  font-size: 20px;
+}
+
+/* breakpoint para pantallas pequeñas */
+@media (max-width: 600px) {
+  .box {
+    min-width: 49%;
+    background-color: rgba(173, 216, 230, 0.5);
+  }
+}
