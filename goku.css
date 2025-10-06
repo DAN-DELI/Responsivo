@@ -1,0 +1,114 @@
+/* === Estilos base (Desktop First) === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(237, 237, 237);
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: transparent;
+}
+
+main.contenedor > h1 {
+  text-align: center;
+  color: black;
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(226px, 1fr));
+  gap: 10px;
+  justify-items: center;
+}
+
+.imagenes > div {
+  background-color: #fff;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+  box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.5);
+  padding: 5px;
+  width: 226px;
+  height: 284px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.imagen-galeria {
+  height: 180px;
+  width: 180px;
+  object-fit: contain;
+  margin: 0 auto;
+  filter: drop-shadow(0px 0px 6px rgb(0, 0, 0));
+  padding-top: 30px;
+}
+
+.imagenes > div h1 {
+  font-size: 21px;
+  color: #4e4d4d;
+  text-shadow: 0px 1px 2px rgba(39, 39, 39, 0.5);
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* === Breakpoints === */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .imagenes {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 8px;
+  }
+
+  .imagenes > div {
+    width: 180px;
+    height: auto;
+  }
+
+  .imagen-galeria {
+    width: 150px;
+    height: 150px;
+    padding-top: 20px;
+  }
+
+  .imagenes > div h1 {
+    font-size: 18px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+  main.contenedor > h1 {
+    font-size: 32px;
+  }
+
+  .imagenes {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .imagenes > div {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .imagen-galeria {
+    width: 160px;
+    height: 160px;
+  }
+
+  .imagenes > div h1 {
+    font-size: 20px;
+  }
+}

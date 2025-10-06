@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #ccc;
+}
+
+/* 1. Fondo adaptable */
+body,
+.fondo {
+  background: rgb(245, 198, 198);
+}
+@media (min-width: 768px) {
+  .fondo,
+  body { 
+  background: rgb(226, 91, 91); }
+}
+@media (min-width: 1200px) {
+  .fondo,
+  body { 
+  background: rgb(157, 169, 195); }
+}
+
+/* 2. Disposición */
+.disposicion {
+  display: flex;
+  flex-direction: column;
+}
+.caja {
+  background: #444;
+  color: white;
+  padding: 20px;
+  margin: 5px 0;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .disposicion { flex-direction: row; }
+  .caja { flex: 1; margin: 5px; }
+}
+
+/* 3. Mobile First */
+.mobile-first {
+  background: #eee;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .mobile-first { 
+  background: rgb(198, 101, 222);
+  color: white; }
+}
+
+/* 4. Desktop First */
+.desktop-first {
+  background: #745d5d;
+  color: white;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .desktop-first { 
+  background: #ff9800; }
+}
+
+/* 5. Menú adaptable */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+.menu ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+.menu a { 
+    color: white; 
+    text-decoration: none; 
+}
+
+@media (max-width: 768px) {
+  .menu ul {
+    flex-direction: column;
+    background: #444;
+    padding: 10px;
+  }
+}
+
+/* 6. Tipografía adaptable */
+.tipografia p {
+  font-size: 18px;
+}
+@media (min-width: 768px) {
+  .tipografia p { font-size: 20px; }
+}
+@media (min-width: 1200px) {
+  .tipografia p { font-size: 34px; }
+}
+
+/* 8. Tarjetas apilables */
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card {
+  background: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
+@media (min-width: 992px) {
+  .tarjetas {
+    flex-direction: row;
+  }
+}
+
+/* 9. Estilos de impresión */
+@media print {
+  body { 
+  color: rgb(25, 0, 255);
+ }
+  .menu, 
+  .galeria { 
+  display: none; }
+}
+
+/* 10. Formulario adaptable */
+.formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .formulario form {
+    display: grid;
+    grid-template-columns: 1fr 10fr;
+    gap: 10px;
+  }
+  .formulario textarea .mensaje--derecha {
+    grid-column: 1 / 3;
+  }
+
+  .formulario button {
+    grid-column: 1/3;
+  }
+}
+
+/* 11. Media queries con unidades relativas */
+@media (min-width: 50em) { /* 50em ~ 800px */
+  body {
+    font-size: 1.2rem;
+  }
+}
+@media (min-width: 75em) { /* 75em ~ 1200px */
+  body {
+    font-size: 1.4rem;
+  }
+}
+
+/* 12. Imagen adaptable */
+.imagen-adaptable {
+  text-align: center;
+}
+
+.imagen {
+  width: 100%;
+  height: 300px;
+  background-image: url(galeria/galeria/imagenes/14Dokkan.webp);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 2px solid #ccc;
+  margin-top: 10px;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .imagen {
+    background-image: url(galeria/galeria/imagenes/15Dokkan.webp);
+  }
+}
+
+/* Escritorio */
+@media (min-width: 1200px) {
+  .imagen {
+    background-image: url(galeria/galeria/imagenes/Android19.webp);
+  }
+}
